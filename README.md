@@ -6,6 +6,8 @@ Tema de **tela cheia** para o [Playnite](https://playnite.link), inspirado no me
 
 Vem em duas versões: **Home Deck (Escuro)** e **Home Deck (Claro)**.
 
+[![Apoie no Ko-fi / Support on Ko-fi](https://img.shields.io/badge/Ko--fi-apoiar%20%2F%20support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/darkdragonal)
+
 | Escuro | Claro |
 |---|---|
 | ![Escuro, todos os consoles](screenshots/escuro_todos.jpg) | ![Claro, todos os consoles](screenshots/claro_todos.jpg) |
@@ -93,6 +95,7 @@ O tema foi feito para capas **quadradas**. Capas em pé (formato de caixa) tamb�
 ## Créditos e licença
 
 - Feito por **DarkDragonal**. Licença [MIT](LICENSE).
+- Gostou? Se quiser apoiar, tem o meu Ko-fi: [ko-fi.com/darkdragonal](https://ko-fi.com/darkdragonal) ☕
 - Baseado no tema padrão de tela cheia do Playnite (MIT). Fontes sob a licença SIL Open Font License. Detalhes em [CREDITS.md](CREDITS.md).
 
 ---
@@ -178,4 +181,5 @@ The theme is designed for **square** covers. Portrait box art works too, but get
 ## Credits and license
 
 - Made by **DarkDragonal**. [MIT](LICENSE) license.
+- Enjoying it? You can support me on Ko-fi: [ko-fi.com/darkdragonal](https://ko-fi.com/darkdragonal) ☕
 - Based on Playnite's default fullscreen theme (MIT). Fonts under the SIL Open Font License. See [CREDITS.md](CREDITS.md).
