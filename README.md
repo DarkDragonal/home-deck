@@ -17,7 +17,7 @@ Vem em duas versões: **Home Deck (Escuro)** e **Home Deck (Claro)**.
 
 ## O que ele tem
 
-- Barra de consoles no meio da tela. Com **Todos** selecionado, todos os ícones ficam coloridos. Quando você escolhe um console, ele vira o **controle** daquele console (colorido) e os outros ficam cinza.
+- Barra de consoles no meio da tela. Com **Todos** selecionado, todos os ícones ficam coloridos. Quando você escolhe um console, ele vira o **controle** daquele console (colorido) e os outros ficam cinza. Enquanto você anda pela barra, todos acendem de novo e, parado, voltam pro cinza.
 - As setas param no primeiro e no último console da barra, sem pular para outro lugar da tela.
 - Relógio e atalhos no topo (Favoritos, Buscar, Filtros, Avisos, Menu), com o botão do controle escrito embaixo de cada um.
 - Capas quadradas com cantos arredondados.
@@ -112,7 +112,7 @@ Two versions: **Home Deck (Escuro)** = dark and **Home Deck (Claro)** = light.
 
 ## Features
 
-- Console bar in the middle of the screen. With **Todos** ("All") selected, every icon is colored. When you pick a console, its icon turns into that console's **controller** (in color) and the others go gray.
+- Console bar in the middle of the screen. With **Todos** ("All") selected, every icon is colored. When you pick a console, its icon turns into that console's **controller** (in color) and the others go gray. While you move along the bar they all light up again, and fade back to gray when you stop.
 - The arrow keys stop at the first and last console of the bar instead of jumping somewhere else on the screen.
 - Clock and shortcuts at the top (Favorites, Search, Filters, Notifications, Menu), each showing its controller button.
 - Square covers with rounded corners.

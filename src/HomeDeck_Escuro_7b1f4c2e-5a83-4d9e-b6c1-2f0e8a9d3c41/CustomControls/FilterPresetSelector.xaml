@@ -98,7 +98,7 @@
                 </LinearGradientBrush>
             </Ellipse.Stroke>
                         </Ellipse>
-                        <Grid x:Name="Icone" Width="76" Height="76"><Rectangle x:Name="IconeCinza" Visibility="Collapsed" Fill="{DynamicResource DDCinzaBrush}" OpacityMask="{DynamicResource HDCon_Generico}" /><Rectangle x:Name="IconeCor" Fill="{DynamicResource HDCon_Generico}" /></Grid>
+                        <Grid x:Name="Icone" Width="76" Height="76"><Rectangle x:Name="IconeCor" Fill="{DynamicResource HDCon_Generico}" /><Rectangle x:Name="IconeCinza" Visibility="Collapsed" Fill="{DynamicResource DDCinzaBrush}" OpacityMask="{DynamicResource HDCon_Generico}" Opacity="{Binding MinHeight, RelativeSource={RelativeSource AncestorType=ItemsControl}}" /></Grid>
                         <Rectangle x:Name="IconeControle" Visibility="Collapsed" Width="76" Height="76" Fill="{DynamicResource HDCon_Generico}" />
                         <Rectangle x:Name="IconeBranco" Visibility="Collapsed" Width="72" Height="72" Fill="{TemplateBinding Foreground}" OpacityMask="{DynamicResource HDCon_Todos}" />
                         <Viewbox x:Name="Texto" Visibility="Collapsed" Stretch="Uniform" StretchDirection="DownOnly" Margin="16,0,16,0">
@@ -173,10 +173,11 @@
                                 <StopStoryboard BeginStoryboardName="Giro" />
                             </Trigger.ExitActions>
                         </Trigger>
-                        <!-- Home Deck: com um console escolhido (filtro ativo) os outros ficam cinza; em Todos, tudo colorido -->
+                        <!-- Home Deck: com um console escolhido (filtro ativo) os outros ficam cinza; em Todos, tudo colorido.
+                             A camada cinza fica por cima do icone colorido e some enquanto voce anda pela barra (ver PART_ItemsFilterPresets) -->
                         <DataTrigger Binding="{Binding DataContext.AppSettings.Fullscreen.FilterSettings.IsActive, RelativeSource={RelativeSource AncestorType=ItemsControl}}" Value="True">
                             <Setter Property="Visibility" Value="Visible" TargetName="IconeCinza" />
-                            <Setter Property="Visibility" Value="Collapsed" TargetName="IconeCor" />
+                            <Setter Property="Opacity" TargetName="IconeCor" Value="{Binding MinHeight, RelativeSource={RelativeSource AncestorType=ItemsControl}, Converter={StaticResource HDMath}, ConverterParameter=1-x}" />
                         </DataTrigger>
                         <!-- Home Deck: "escolhido" = este filtro e o filtro selecionado no Playnite (nao usa o IsChecked, que inverte a cada clique) -->
                         <DataTrigger Value="True">
@@ -386,6 +387,22 @@
                 <ControlTemplate TargetType="{x:Type FilterPresetSelector}">
                     <ItemsControlEx x:Name="PART_ItemsFilterPresets" Focusable="False"
                                     KeyboardNavigation.DirectionalNavigation="Continue" HorizontalLayout="True">
+                        <!-- Home Deck: MinHeight aqui guarda o "quanto de cinza" (1 = cinza, 0 = colorido).
+                             Cada vez que a seta muda de console, tudo fica colorido; parado por 1,5 s, volta pro cinza. -->
+                        <ItemsControlEx.MinHeight>1</ItemsControlEx.MinHeight>
+                        <ItemsControlEx.Triggers>
+                            <EventTrigger RoutedEvent="UIElement.GotKeyboardFocus">
+                                <BeginStoryboard>
+                                    <Storyboard>
+                                        <DoubleAnimationUsingKeyFrames Storyboard.TargetProperty="MinHeight">
+                                            <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="0" />
+                                            <DiscreteDoubleKeyFrame KeyTime="0:0:1.5" Value="0" />
+                                            <LinearDoubleKeyFrame KeyTime="0:0:1.9" Value="1" />
+                                        </DoubleAnimationUsingKeyFrames>
+                                    </Storyboard>
+                                </BeginStoryboard>
+                            </EventTrigger>
+                        </ItemsControlEx.Triggers>
                         <ItemsControl.ItemContainerStyle>
                             <Style TargetType="FrameworkElement">
                                 <Setter Property="Grid.Column" Value="25" />
