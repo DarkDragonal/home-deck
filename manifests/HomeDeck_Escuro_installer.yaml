@@ -1,5 +1,11 @@
 AddonId: 'HomeDeck_Escuro_7b1f4c2e-5a83-4d9e-b6c1-2f0e8a9d3c41'
 Packages:
+  - Version: 1.0.4
+    RequiredApiVersion: 2.0.0
+    ReleaseDate: 2026-12-19
+    PackageUrl: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/release/HomeDeck_Escuro_1.0.4.pthm
+    Changelog:
+      - 'Fix: pressing the selected console again no longer flips its icon'
   - Version: 1.0.3
     RequiredApiVersion: 2.0.0
     ReleaseDate: 2026-12-19

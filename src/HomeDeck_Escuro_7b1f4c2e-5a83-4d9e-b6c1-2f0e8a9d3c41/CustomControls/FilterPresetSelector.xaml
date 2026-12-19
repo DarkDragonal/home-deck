@@ -4,9 +4,12 @@
                     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
                     xmlns:sys="clr-namespace:System;assembly=mscorlib"
                     xmlns:pbeh="clr-namespace:Playnite.Behaviors;assembly=Playnite"
+                    xmlns:math="clr-namespace:HexInnovation;assembly=MathConverter"
                     mc:Ignorable="d">
 
     <!-- Home Deck: icones da barra. Para trocar um icone, troque o PNG com o mesmo nome em Images/consoles ou Images/controles -->
+    <!-- Home Deck: compara o filtro deste botao com o filtro escolhido no Playnite (MathConverter vem junto com o Playnite) -->
+    <math:MathConverter x:Key="HDMath" />
     <ImageBrush x:Key="HDCon_Todos" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Todos.png'}" />
     <ImageBrush x:Key="HDCon_PC" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PC.png'}" />
     <ImageBrush x:Key="HDCon_Ports" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Ports.png'}" />
@@ -175,13 +178,20 @@
                             <Setter Property="Visibility" Value="Visible" TargetName="IconeCinza" />
                             <Setter Property="Visibility" Value="Collapsed" TargetName="IconeCor" />
                         </DataTrigger>
-                        <Trigger Property="IsChecked" Value="True">
+                        <!-- Home Deck: "escolhido" = este filtro e o filtro selecionado no Playnite (nao usa o IsChecked, que inverte a cada clique) -->
+                        <DataTrigger Value="True">
+                            <DataTrigger.Binding>
+                                <MultiBinding Converter="{StaticResource HDMath}" ConverterParameter="x == y">
+                                    <Binding Path="Id" />
+                                    <Binding Path="DataContext.AppSettings.Fullscreen.SelectedFilterPreset" RelativeSource="{RelativeSource AncestorType=ItemsControl}" />
+                                </MultiBinding>
+                            </DataTrigger.Binding>
                             <Setter Property="Visibility" Value="Collapsed" TargetName="IconeCinza" />
                             <Setter Property="Visibility" Value="Visible" TargetName="IconeCor" />
                             <Setter Property="Visibility" Value="Visible" TargetName="Ponto" />
                             <Setter Property="Visibility" Value="Collapsed" TargetName="Icone" />
                             <Setter Property="Visibility" Value="Visible" TargetName="IconeControle" />
-                        </Trigger>
+                        </DataTrigger>
                         <Trigger Property="IsFocused" Value="True">
                             <Setter Property="Visibility" Value="Hidden" TargetName="Ponto" />
                             <Setter Property="Visibility" Value="Visible" TargetName="Rotulo" />
@@ -202,11 +212,11 @@
                             <Setter Property="Visibility" Value="Collapsed" TargetName="Icone" />
                             <Setter Property="Visibility" Value="Visible" TargetName="IconeBranco" />
                         </DataTrigger>
-                        <!-- Home Deck: "Todos" selecionado fica invertido (fundo vazado, borda e icone vermelhos) e sem a bolinha -->
+                        <!-- Home Deck: "Todos" selecionado (nenhum filtro ligado) fica invertido (fundo vazado, borda e icone vermelhos) e sem a bolinha -->
                         <MultiDataTrigger>
                             <MultiDataTrigger.Conditions>
                                 <Condition Binding="{Binding Name}" Value="Todos" />
-                                <Condition Binding="{Binding IsChecked, RelativeSource={RelativeSource Self}}" Value="True" />
+                                <Condition Binding="{Binding DataContext.AppSettings.Fullscreen.FilterSettings.IsActive, RelativeSource={RelativeSource AncestorType=ItemsControl}}" Value="False" />
                             </MultiDataTrigger.Conditions>
                             <Setter Property="Fill" Value="Transparent" TargetName="Fundo" />
                             <Setter Property="Stroke" Value="#FFE60012" TargetName="Fundo" />
@@ -214,11 +224,11 @@
                             <Setter Property="Fill" Value="#FFE60012" TargetName="IconeBranco" />
                             <Setter Property="Visibility" Value="Hidden" TargetName="Ponto" />
                         </MultiDataTrigger>
-                        <!-- Home Deck: "All" selecionado fica invertido (fundo vazado, borda e icone vermelhos) e sem a bolinha -->
+                        <!-- Home Deck: "All" selecionado (nenhum filtro ligado) fica invertido (fundo vazado, borda e icone vermelhos) e sem a bolinha -->
                         <MultiDataTrigger>
                             <MultiDataTrigger.Conditions>
                                 <Condition Binding="{Binding Name}" Value="All" />
-                                <Condition Binding="{Binding IsChecked, RelativeSource={RelativeSource Self}}" Value="True" />
+                                <Condition Binding="{Binding DataContext.AppSettings.Fullscreen.FilterSettings.IsActive, RelativeSource={RelativeSource AncestorType=ItemsControl}}" Value="False" />
                             </MultiDataTrigger.Conditions>
                             <Setter Property="Fill" Value="Transparent" TargetName="Fundo" />
                             <Setter Property="Stroke" Value="#FFE60012" TargetName="Fundo" />
