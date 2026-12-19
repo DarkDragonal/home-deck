@@ -1,5 +1,13 @@
 AddonId: 'HomeDeck_Claro_3e9d6a10-c47b-4f25-9e8a-51b2d7c0f6a8'
 Packages:
+  - Version: 1.0.3
+    RequiredApiVersion: 2.0.0
+    ReleaseDate: 2026-12-19
+    PackageUrl: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/release/HomeDeck_Claro_1.0.3.pthm
+    Changelog:
+      - 'Updated bottom-corner controller icons'
+      - 'Selected "All" button is drawn inverted, without the selection dot'
+      - 'Original PC and Ports icons are back'
   - Version: 1.0.2
     RequiredApiVersion: 2.0.0
     ReleaseDate: 2026-12-19

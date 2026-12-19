@@ -202,6 +202,30 @@
                             <Setter Property="Visibility" Value="Collapsed" TargetName="Icone" />
                             <Setter Property="Visibility" Value="Visible" TargetName="IconeBranco" />
                         </DataTrigger>
+                        <!-- Home Deck: "Todos" selecionado fica invertido (fundo vazado, borda e icone vermelhos) e sem a bolinha -->
+                        <MultiDataTrigger>
+                            <MultiDataTrigger.Conditions>
+                                <Condition Binding="{Binding Name}" Value="Todos" />
+                                <Condition Binding="{Binding IsChecked, RelativeSource={RelativeSource Self}}" Value="True" />
+                            </MultiDataTrigger.Conditions>
+                            <Setter Property="Fill" Value="Transparent" TargetName="Fundo" />
+                            <Setter Property="Stroke" Value="#FFE60012" TargetName="Fundo" />
+                            <Setter Property="StrokeThickness" Value="5" TargetName="Fundo" />
+                            <Setter Property="Fill" Value="#FFE60012" TargetName="IconeBranco" />
+                            <Setter Property="Visibility" Value="Hidden" TargetName="Ponto" />
+                        </MultiDataTrigger>
+                        <!-- Home Deck: "All" selecionado fica invertido (fundo vazado, borda e icone vermelhos) e sem a bolinha -->
+                        <MultiDataTrigger>
+                            <MultiDataTrigger.Conditions>
+                                <Condition Binding="{Binding Name}" Value="All" />
+                                <Condition Binding="{Binding IsChecked, RelativeSource={RelativeSource Self}}" Value="True" />
+                            </MultiDataTrigger.Conditions>
+                            <Setter Property="Fill" Value="Transparent" TargetName="Fundo" />
+                            <Setter Property="Stroke" Value="#FFE60012" TargetName="Fundo" />
+                            <Setter Property="StrokeThickness" Value="5" TargetName="Fundo" />
+                            <Setter Property="Fill" Value="#FFE60012" TargetName="IconeBranco" />
+                            <Setter Property="Visibility" Value="Hidden" TargetName="Ponto" />
+                        </MultiDataTrigger>
                         <DataTrigger Binding="{Binding Name}" Value="Favoritos">
                             <Setter Property="Fill" Value="#FFE60012" TargetName="Fundo" />
                             <Setter Property="Margin" Value="4" TargetName="Fundo" />
