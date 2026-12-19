@@ -1,5 +1,11 @@
 AddonId: 'HomeDeck_Claro_3e9d6a10-c47b-4f25-9e8a-51b2d7c0f6a8'
 Packages:
+  - Version: 1.0.6
+    RequiredApiVersion: 2.0.0
+    ReleaseDate: 2026-12-19
+    PackageUrl: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/release/HomeDeck_Claro_1.0.6.pthm
+    Changelog:
+      - 'PC icon is now blue so it lights up like the other consoles'
   - Version: 1.0.5
     RequiredApiVersion: 2.0.0
     ReleaseDate: 2026-12-19
