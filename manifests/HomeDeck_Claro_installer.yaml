@@ -1,5 +1,13 @@
 AddonId: 'HomeDeck_Claro_3e9d6a10-c47b-4f25-9e8a-51b2d7c0f6a8'
 Packages:
+  - Version: 1.0.2
+    RequiredApiVersion: 2.0.0
+    ReleaseDate: 2026-12-19
+    PackageUrl: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/release/HomeDeck_Claro_1.0.2.pthm
+    Changelog:
+      - 'New controller icons in the bottom corner'
+      - 'Smaller bottom-right button labels'
+      - 'Play button reads OK when the console bar or top icons are focused'
   - Version: 1.0.1
     RequiredApiVersion: 2.0.0
     ReleaseDate: 2026-12-19

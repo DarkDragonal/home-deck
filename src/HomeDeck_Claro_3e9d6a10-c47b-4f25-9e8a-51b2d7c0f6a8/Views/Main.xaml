@@ -38,7 +38,7 @@
                                     <TextBlock x:Name="PART_TextClock" Style="{DynamicResource TextBlockBaseStyle}" FontFamily="{DynamicResource DDFonteRelogio}"
                                                FontSize="44" VerticalAlignment="Center" />
                                     <!-- Home Deck: icones extras ao lado do relogio, menores (como no Switch 2) -->
-                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="40,0,0,0">
+                                    <StackPanel x:Name="HDIconesTopo" Orientation="Horizontal" VerticalAlignment="Center" Margin="40,0,0,0">
                                         <StackPanel.LayoutTransform><ScaleTransform ScaleX="0.62" ScaleY="0.62" /></StackPanel.LayoutTransform>
                                     <!-- Favoritos: liga/desliga o filtro de favoritos -->
                                     <CheckBoxEx x:Name="DDFavoritos" Uid="botao" Tag="Favoritos" Width="104" Height="104" Margin="15,0,15,0"
@@ -272,7 +272,24 @@
                                     <ButtonEx x:Name="PART_ButtonInstall" Style="{DynamicResource ButtonBottomMenu}" Content="{DynamicResource LOCInstallGame}" />
                                     <ButtonEx x:Name="PART_ButtonDetails" Style="{DynamicResource ButtonBottomMenu}" Content="Detalhes" />
                                     <ButtonEx x:Name="PART_ButtonGameOptions" Style="{DynamicResource ButtonBottomMenu}" Content="Opções" />
-                                    <ButtonEx x:Name="PART_ButtonPlay" Style="{DynamicResource ButtonBottomMenu}" Content="Iniciar" />
+                                    <!-- Home Deck: "Iniciar" em cima de um jogo; "OK" quando o foco esta na barra de consoles ou nos icones do topo -->
+                                    <ButtonEx x:Name="PART_ButtonPlay" Style="{DynamicResource ButtonBottomMenu}">
+                                        <TextBlock FontSize="30" Foreground="{DynamicResource TextBrush}">
+                                            <TextBlock.Style>
+                                                <Style TargetType="TextBlock">
+                                                    <Setter Property="Text" Value="Iniciar" />
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding IsKeyboardFocusWithin, ElementName=PART_FilterPresetSelector}" Value="True">
+                                                            <Setter Property="Text" Value="OK" />
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding IsKeyboardFocusWithin, ElementName=HDIconesTopo}" Value="True">
+                                                            <Setter Property="Text" Value="OK" />
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </TextBlock.Style>
+                                        </TextBlock>
+                                    </ButtonEx>
                                 </StackPanel>
                             </Grid>
                         </Grid>

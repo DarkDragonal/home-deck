@@ -10,12 +10,12 @@
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="ButtonEx">
-                    <Border Background="{TemplateBinding Background}" Margin="44,0,0,0">
+                    <Border Background="{TemplateBinding Background}" Margin="34,0,0,0">
                         <StackPanel Orientation="Horizontal">
                             <ContentControl ContentTemplate="{TemplateBinding InputHint}"
-                                            Width="36" Height="36" VerticalAlignment="Center"
-                                            Margin="0,0,12,0" Focusable="False"/>
-                            <TextBlock Style="{DynamicResource TextBlockBaseStyle}" FontSize="40"
+                                            Width="28" Height="28" VerticalAlignment="Center"
+                                            Margin="0,0,10,0" Focusable="False"/>
+                            <TextBlock Style="{DynamicResource TextBlockBaseStyle}" FontSize="30"
                                        Foreground="{DynamicResource TextBrush}" VerticalAlignment="Center">
                                 <ContentPresenter />
                             </TextBlock>
