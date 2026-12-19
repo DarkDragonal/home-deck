@@ -1,0 +1,72 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                    mc:Ignorable="d">
+
+    <Style x:Key="ListGameItemStyle" TargetType="ListBoxItem">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+        <Setter Property="SnapsToDevicePixels" Value="True" />
+        <Setter Property="VerticalAlignment" Value="Stretch" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ListBoxItem">
+                    <ControlTemplate.Resources>
+                        <Storyboard x:Key="Girar">
+                            <DoubleAnimation Storyboard.TargetName="Anel" Storyboard.TargetProperty="(Border.BorderBrush).(Brush.RelativeTransform).(RotateTransform.Angle)"
+                                             From="0" To="360" Duration="0:0:6" RepeatBehavior="Forever" />
+                        </Storyboard>
+                    </ControlTemplate.Resources>
+                    <Grid Margin="11" d:DataContext="{x:Static DesignMainViewModel.DesignSelectedGameIntance}">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="56" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <StackPanel x:Name="Nome" Orientation="Horizontal" Visibility="Hidden" HorizontalAlignment="Center"
+                                    VerticalAlignment="Center" Margin="-300,0,-300,6">
+                            <TextBlock Text="{Binding DisplayName}" Style="{DynamicResource TextBlockBaseStyle}" FontSize="38"
+                                       Foreground="{DynamicResource GlyphBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" MaxWidth="900" />
+                        </StackPanel>
+                        <Grid Grid.Row="1" HorizontalAlignment="Center"
+                              Width="{Binding ActualHeight, RelativeSource={RelativeSource Self}}">
+                            <ContentPresenter />
+                            <Border x:Name="Anel" CornerRadius="30" BorderThickness="7" Margin="-11" Visibility="Hidden">
+            <Border.BorderBrush>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <LinearGradientBrush.RelativeTransform>
+                        <RotateTransform CenterX="0.5" CenterY="0.5" Angle="0" />
+                    </LinearGradientBrush.RelativeTransform>
+                    <GradientStop Color="#FFF8C7FF" Offset="0" />
+                    <GradientStop Color="#FF8672FF" Offset="0.25" />
+                    <GradientStop Color="#FF006FFF" Offset="0.5" />
+                    <GradientStop Color="#FFBDFEFA" Offset="0.75" />
+                    <GradientStop Color="#FFF8C7FF" Offset="1" />
+                </LinearGradientBrush>
+            </Border.BorderBrush>
+                            </Border>
+                        </Grid>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="ItemsControl.AlternationIndex" Value="0">
+                            <Setter Property="HorizontalAlignment" Value="Left" TargetName="Nome" />
+                            <Setter Property="Margin" Value="0,0,-800,6" TargetName="Nome" />
+                        </Trigger>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="Visibility" Value="Visible" TargetName="Anel" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="Nome" />
+                            <Setter Property="Canvas.ZIndex" Value="90" />
+                            <Trigger.EnterActions>
+                                <BeginStoryboard x:Name="Giro" Storyboard="{StaticResource Girar}" />
+                            </Trigger.EnterActions>
+                            <Trigger.ExitActions>
+                                <StopStoryboard BeginStoryboardName="Giro" />
+                            </Trigger.ExitActions>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

@@ -1,0 +1,140 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                    mc:Ignorable="d">
+
+    <Color x:Key="BlackColor">#FF000000</Color>
+    <Color x:Key="WhiteColor">#FFFFFFFF</Color>
+    <Color x:Key="GlyphColor">#FF4EE0F5</Color>
+    <Color x:Key="GlyphLightColor">#FF8FF3FF</Color>
+    <Color x:Key="SelectionLightColor">#FFA5A7AE</Color>
+    <Color x:Key="OverlayColor">#CC000000</Color>
+    <Color x:Key="ControlBackgroundColor">#FF3A3C44</Color>
+    <Color x:Key="ControlBackgroundColorDark">#FF2D2D31</Color>
+    <Color x:Key="TextColor">#FFF6F6F8</Color>
+    <Color x:Key="TextColorDark">#FFA5A7AE</Color>
+    <Color x:Key="DDFundoColor">#FF18181A</Color>
+    <Color x:Key="DDPainelColor">#F52D2D31</Color>
+    <Color x:Key="DDCapaVaziaColor">#FF2D2D31</Color>
+    <Color x:Key="DDFocoColor">#FF3A3C44</Color>
+    <Color x:Key="DDCinzaColor">#FFD4D6DE</Color>
+    <Color x:Key="DDSombraColor">#69000000</Color>
+    <LinearGradientBrush x:Key="DDAnelBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FFF8C7FF" Offset="0" />
+        <GradientStop Color="#FF8672FF" Offset="0.25" />
+        <GradientStop Color="#FF006FFF" Offset="0.5" />
+        <GradientStop Color="#FFBDFEFA" Offset="0.75" />
+        <GradientStop Color="#FFF8C7FF" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="DDSelecaoBrush" Color="#FF4EE0F5" />
+    <SolidColorBrush x:Key="DDLigadoBrush" Color="#FF2E7BFF" />
+    <SolidColorBrush x:Key="DDFocoBrush" Color="{DynamicResource DDFocoColor}" />
+    <SolidColorBrush x:Key="DDCinzaBrush" Color="{DynamicResource DDCinzaColor}" />
+    <SolidColorBrush x:Key="DDCianoBrush" Color="#FF2ACEE8" />
+    <SolidColorBrush x:Key="DDAmareloBrush" Color="#FFF8B226" />
+    <SolidColorBrush x:Key="DDVermelhoBrush" Color="#FFEE424A" />
+    <SolidColorBrush x:Key="DDVioletaBrush" Color="#FF9272FF" />
+
+    <SolidColorBrush x:Key="TextBrush" Color="{DynamicResource TextColor}" />
+    <SolidColorBrush x:Key="TextBrushDark" Color="{DynamicResource TextColorDark}" />
+    <SolidColorBrush x:Key="GlyphBrush" Color="{DynamicResource GlyphColor}" />
+    <SolidColorBrush x:Key="GlyphLightBrush" Color="{DynamicResource GlyphLightColor}" />
+    <SolidColorBrush x:Key="ControlBackgroundBrush" Color="{DynamicResource ControlBackgroundColor}" />
+    <SolidColorBrush x:Key="ControlBackgroundDarkBrush" Color="{DynamicResource ControlBackgroundColorDark}" />
+    <SolidColorBrush x:Key="SelectionLightBrush" Color="{DynamicResource SelectionLightColor}" />
+    <SolidColorBrush x:Key="OverlayBrush" Color="{DynamicResource OverlayColor}" />
+    <SolidColorBrush x:Key="CheckBoxCheckMarkBkBrush" Color="{DynamicResource ControlBackgroundColorDark}" />
+    <SolidColorBrush x:Key="DDFundoBrush" Color="{DynamicResource DDFundoColor}" />
+    <SolidColorBrush x:Key="DDPainelBrush" Color="{DynamicResource DDPainelColor}" />
+    <SolidColorBrush x:Key="DDCapaVaziaBrush" Color="{DynamicResource DDCapaVaziaColor}" />
+
+    <sys:Double x:Key="FontSizeSmall">18</sys:Double>
+    <sys:Double x:Key="FontSize">22</sys:Double>
+    <sys:Double x:Key="FilterPanelWidth">440</sys:Double>
+    <GridLength x:Key="ProgressWindowWidth">640</GridLength>
+
+    <FontFamily x:Key="DDFonte">Segoe UI</FontFamily>
+
+    <!-- FONTE DO RELOGIO: pra trocar, deixe so UMA das linhas abaixo ativa (as outras ficam entre os sinais de comentario)
+         1 = M PLUS Rounded (padrao) | 2 = Nunito | 3 = Varela Round | 4 = fonte normal do tema -->
+    <FontFamily x:Key="DDFonteRelogio">./Fonts/#Rounded Mplus 1c Medium</FontFamily>
+    <!-- <FontFamily x:Key="DDFonteRelogio">./Fonts/#Nunito SemiBold</FontFamily> -->
+    <!-- <FontFamily x:Key="DDFonteRelogio">./Fonts/#Varela Round</FontFamily> -->
+    <!-- <FontFamily x:Key="DDFonteRelogio">Segoe UI</FontFamily> -->
+
+    <Style x:Key="TextBlockBaseStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="{DynamicResource FontSize}" />
+        <Setter Property="FontFamily" Value="{DynamicResource DDFonte}" />
+        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+    </Style>
+
+    <SolidColorBrush x:Key="MainBackgourndBrush" Color="{DynamicResource DDFundoColor}" />
+    <SolidColorBrush x:Key="WindowBackgourndBrush" Color="{DynamicResource DDFundoColor}" />
+    <SolidColorBrush x:Key="TopBarBackgroundBrush" Color="Transparent" />
+    <SolidColorBrush x:Key="BottomBarBackgroundBrush" Color="Transparent" />
+    <SolidColorBrush x:Key="OverlayMenuBackgroundBrush" Color="{DynamicResource DDPainelColor}" />
+    <SolidColorBrush x:Key="SelectionBrush" Color="{DynamicResource GlyphColor}" />
+    <SolidColorBrush x:Key="GameDetailsBackgroundBrush" Color="{DynamicResource DDFundoColor}" />
+    <SolidColorBrush x:Key="WarningBrush" Color="#FFE5484D" />
+
+    <ControlTemplate x:Key="DDBotaoMenuTemplate" TargetType="ButtonEx">
+        <!-- linha de menu no estilo Switch 2: divisoria embaixo e caixa com anel colorido na selecao -->
+        <Grid Background="Transparent" MinHeight="58">
+            <Rectangle Height="2" VerticalAlignment="Bottom" Margin="6,0,6,0" Fill="{DynamicResource ControlBackgroundBrush}" />
+            <Border x:Name="Fundo" CornerRadius="16" BorderThickness="4.5" Margin="2,4,2,4"
+                    Background="{DynamicResource DDFocoBrush}" Visibility="Hidden">
+                <Border.BorderBrush>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#FFF8C7FF" Offset="0" />
+                        <GradientStop Color="#FF8672FF" Offset="0.25" />
+                        <GradientStop Color="#FF006FFF" Offset="0.5" />
+                        <GradientStop Color="#FFBDFEFA" Offset="0.75" />
+                        <GradientStop Color="#FFF8C7FF" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.BorderBrush>
+            </Border>
+            <TextBlock x:Name="Texto" Style="{DynamicResource TextBlockBaseStyle}" FontSize="28"
+                       Foreground="{TemplateBinding Foreground}" VerticalAlignment="Center"
+                       Margin="30,7,24,7">
+                <ContentPresenter />
+            </TextBlock>
+        </Grid>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsFocused" Value="True">
+                <Setter Property="Visibility" Value="Visible" TargetName="Fundo" />
+            </Trigger>
+            <Trigger Property="IsEnabled" Value="False">
+                <Setter Property="Opacity" Value="0.45" />
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+
+    <ControlTemplate x:Key="DDBotaoPilulaTemplate" TargetType="ButtonEx">
+        <Grid MinHeight="64">
+            <Border x:Name="Fundo" CornerRadius="32" Background="{DynamicResource ControlBackgroundBrush}" />
+            <Border x:Name="Anel" CornerRadius="36" BorderThickness="5" Margin="-5" Visibility="Hidden">
+                <Border.BorderBrush>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#FFF8C7FF" Offset="0" />
+                        <GradientStop Color="#FF8672FF" Offset="0.25" />
+                        <GradientStop Color="#FF006FFF" Offset="0.5" />
+                        <GradientStop Color="#FFBDFEFA" Offset="0.75" />
+                        <GradientStop Color="#FFF8C7FF" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.BorderBrush>
+            </Border>
+            <TextBlock Style="{DynamicResource TextBlockBaseStyle}" FontSize="30" Foreground="{DynamicResource TextBrush}"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" Margin="40,10,40,10">
+                <ContentPresenter />
+            </TextBlock>
+        </Grid>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsFocused" Value="True">
+                <Setter Property="Visibility" Value="Visible" TargetName="Anel" />
+                <Setter Property="Background" Value="{DynamicResource DDFocoBrush}" TargetName="Fundo" />
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+</ResourceDictionary>

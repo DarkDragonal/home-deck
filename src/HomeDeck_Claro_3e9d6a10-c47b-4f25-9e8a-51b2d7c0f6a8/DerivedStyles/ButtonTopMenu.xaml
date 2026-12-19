@@ -1,0 +1,89 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                    mc:Ignorable="d">
+
+    <Style x:Key="ButtonTopMenu" TargetType="ButtonEx">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+        <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+        <Setter Property="SnapsToDevicePixels" Value="True" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="Focusable" Value="True" />
+        <Setter Property="Uid" Value="botao" />
+        <Setter Property="Width" Value="104" />
+        <Setter Property="Height" Value="104" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ButtonEx">
+                    <ControlTemplate.Resources>
+                        <Storyboard x:Key="Girar">
+                            <DoubleAnimation Storyboard.TargetName="Anel" Storyboard.TargetProperty="(Shape.Stroke).(Brush.RelativeTransform).(RotateTransform.Angle)"
+                                             From="0" To="360" Duration="0:0:6" RepeatBehavior="Forever" />
+                        </Storyboard>
+                    </ControlTemplate.Resources>
+                    <Grid>
+                        <Ellipse x:Name="Brilho" Margin="-26" Visibility="Hidden" IsHitTestVisible="False">
+                            <Ellipse.Fill>
+                                <RadialGradientBrush>
+                                    <GradientStop Color="#334890E0" Offset="0.55" />
+                                    <GradientStop Color="#1A4890E0" Offset="0.8" />
+                                    <GradientStop Color="#004890E0" Offset="1" />
+                                </RadialGradientBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                        <Ellipse x:Name="Fundo" Fill="{TemplateBinding Background}" />
+                        <Ellipse x:Name="Anel" StrokeThickness="6" Margin="-10" Visibility="Hidden">
+            <Ellipse.Stroke>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <LinearGradientBrush.RelativeTransform>
+                        <RotateTransform CenterX="0.5" CenterY="0.5" Angle="0" />
+                    </LinearGradientBrush.RelativeTransform>
+                    <GradientStop Color="#FFF8C7FF" Offset="0" />
+                    <GradientStop Color="#FF8672FF" Offset="0.25" />
+                    <GradientStop Color="#FF006FFF" Offset="0.5" />
+                    <GradientStop Color="#FFBDFEFA" Offset="0.75" />
+                    <GradientStop Color="#FFF8C7FF" Offset="1" />
+                </LinearGradientBrush>
+            </Ellipse.Stroke>
+                        </Ellipse>
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <ContentPresenter.LayoutTransform>
+                                <ScaleTransform ScaleX="1.45" ScaleY="1.45" />
+                            </ContentPresenter.LayoutTransform>
+                        </ContentPresenter>
+                        <StackPanel x:Name="Rotulo" Orientation="Horizontal" Visibility="Hidden" IsHitTestVisible="False"
+                                    HorizontalAlignment="Center" VerticalAlignment="Top" Margin="-150,129,-150,-200">
+                            <!-- Home Deck: botao do controle que faz a mesma coisa (atalho oculto) -->
+                            <ContentControl x:Name="Atalho" ContentTemplate="{TemplateBinding InputHint}" Width="36" Height="36"
+                                            VerticalAlignment="Center" Margin="0,0,10,0" Focusable="False" />
+                            <TextBlock Text="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}"
+                                       Style="{DynamicResource TextBlockBaseStyle}" FontSize="40" Foreground="{DynamicResource GlyphBrush}"
+                                       VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="Visibility" Value="Visible" TargetName="Anel" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="Brilho" />
+                            <Setter Property="Fill" Value="{DynamicResource DDFocoBrush}" TargetName="Fundo" />
+                            <Setter Property="Margin" Value="-7" TargetName="Fundo" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="Rotulo" />
+                            <Trigger.EnterActions>
+                                <BeginStoryboard x:Name="Giro" Storyboard="{StaticResource Girar}" />
+                            </Trigger.EnterActions>
+                            <Trigger.ExitActions>
+                                <StopStoryboard BeginStoryboardName="Giro" />
+                            </Trigger.ExitActions>
+                        </Trigger>
+                        <Trigger Property="InputHint" Value="{x:Null}">
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="Atalho" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

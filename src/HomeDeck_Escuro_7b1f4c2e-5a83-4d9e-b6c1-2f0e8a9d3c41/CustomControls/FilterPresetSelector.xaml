@@ -1,0 +1,457 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+                    xmlns:pbeh="clr-namespace:Playnite.Behaviors;assembly=Playnite"
+                    mc:Ignorable="d">
+
+    <!-- Home Deck: icones da barra. Para trocar um icone, troque o PNG com o mesmo nome em Images/consoles ou Images/controles -->
+    <ImageBrush x:Key="HDCon_Todos" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Todos.png'}" />
+    <ImageBrush x:Key="HDCon_PC" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PC.png'}" />
+    <ImageBrush x:Key="HDCon_Ports" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Ports.png'}" />
+    <ImageBrush x:Key="HDCon_NES" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/NES.png'}" />
+    <ImageBrush x:Key="HDCon_GB" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/GB.png'}" />
+    <ImageBrush x:Key="HDCon_SNES" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/SNES.png'}" />
+    <ImageBrush x:Key="HDCon_N64" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/N64.png'}" />
+    <ImageBrush x:Key="HDCon_GBC" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/GBC.png'}" />
+    <ImageBrush x:Key="HDCon_GBA" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/GBA.png'}" />
+    <ImageBrush x:Key="HDCon_GameCube" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/GameCube.png'}" />
+    <ImageBrush x:Key="HDCon_DS" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/DS.png'}" />
+    <ImageBrush x:Key="HDCon_Wii" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Wii.png'}" />
+    <ImageBrush x:Key="HDCon_3DS" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/3DS.png'}" />
+    <ImageBrush x:Key="HDCon_Wii_U" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Wii U.png'}" />
+    <ImageBrush x:Key="HDCon_Switch" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Switch.png'}" />
+    <ImageBrush x:Key="HDCon_Switch_2" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Switch 2.png'}" />
+    <ImageBrush x:Key="HDCon_PS1" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PS1.png'}" />
+    <ImageBrush x:Key="HDCon_PS2" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PS2.png'}" />
+    <ImageBrush x:Key="HDCon_PSP" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PSP.png'}" />
+    <ImageBrush x:Key="HDCon_PS3" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PS3.png'}" />
+    <ImageBrush x:Key="HDCon_PS_Vita" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PS Vita.png'}" />
+    <ImageBrush x:Key="HDCon_PS4" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/PS4.png'}" />
+    <ImageBrush x:Key="HDCon_Xbox_360" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Xbox 360.png'}" />
+    <ImageBrush x:Key="HDCon_Mega_Drive" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Mega Drive.png'}" />
+    <ImageBrush x:Key="HDCon_Java" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Java.png'}" />
+    <ImageBrush x:Key="HDCon_Generico" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/consoles/Generico.png'}" />
+    <ImageBrush x:Key="HDCtl_NES" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/NES.png'}" />
+    <ImageBrush x:Key="HDCtl_SNES" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/SNES.png'}" />
+    <ImageBrush x:Key="HDCtl_N64" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/N64.png'}" />
+    <ImageBrush x:Key="HDCtl_GameCube" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/GameCube.png'}" />
+    <ImageBrush x:Key="HDCtl_Wii" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/Wii.png'}" />
+    <ImageBrush x:Key="HDCtl_Wii_U" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/Wii U.png'}" />
+    <ImageBrush x:Key="HDCtl_Switch" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/Switch.png'}" />
+    <ImageBrush x:Key="HDCtl_Switch_2" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/Switch 2.png'}" />
+    <ImageBrush x:Key="HDCtl_PS1" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/PS1.png'}" />
+    <ImageBrush x:Key="HDCtl_PS2" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/PS2.png'}" />
+    <ImageBrush x:Key="HDCtl_PS3" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/PS3.png'}" />
+    <ImageBrush x:Key="HDCtl_PS4" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/PS4.png'}" />
+    <ImageBrush x:Key="HDCtl_Xbox_360" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/Xbox 360.png'}" />
+    <ImageBrush x:Key="HDCtl_Mega_Drive" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" ImageSource="{ThemeFile 'Images/controles/Mega Drive.png'}" />
+
+
+    <Style x:Key="ItemFilterQuickPreset" TargetType="CheckBoxEx">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+        <Setter Property="SnapsToDevicePixels" Value="True" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+        <Setter Property="Tag" Value="" />
+        <Setter Property="Uid" Value="preset" />
+        <Setter Property="Margin" Value="-124,0,-124,0" />
+        <Setter Property="Width" Value="372" />
+        <Setter Property="Grid.Column" Value="25" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="CheckBoxEx">
+                    <ControlTemplate.Resources>
+                        <Storyboard x:Key="Girar">
+                            <DoubleAnimation Storyboard.TargetName="Anel" Storyboard.TargetProperty="(Shape.Stroke).(Brush.RelativeTransform).(RotateTransform.Angle)"
+                                             From="0" To="360" Duration="0:0:6" RepeatBehavior="Forever" />
+                        </Storyboard>
+                    </ControlTemplate.Resources>
+                    <Grid Width="372" Height="104" Margin="0,130,0,130">
+                    <Grid Width="104" Height="104">
+                        <Ellipse x:Name="Brilho" Margin="-26" Visibility="Hidden" IsHitTestVisible="False">
+                            <Ellipse.Fill>
+                                <RadialGradientBrush>
+                                    <GradientStop Color="#33FFFFFF" Offset="0.55" />
+                                    <GradientStop Color="#1AFFFFFF" Offset="0.8" />
+                                    <GradientStop Color="#00FFFFFF" Offset="1" />
+                                </RadialGradientBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                        <Ellipse x:Name="Fundo" Fill="Transparent" />
+                        <Ellipse x:Name="Anel" StrokeThickness="6" Margin="-10" Visibility="Hidden">
+            <Ellipse.Stroke>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <LinearGradientBrush.RelativeTransform>
+                        <RotateTransform CenterX="0.5" CenterY="0.5" Angle="0" />
+                    </LinearGradientBrush.RelativeTransform>
+                    <GradientStop Color="#FFF8C7FF" Offset="0" />
+                    <GradientStop Color="#FF8672FF" Offset="0.25" />
+                    <GradientStop Color="#FF006FFF" Offset="0.5" />
+                    <GradientStop Color="#FFBDFEFA" Offset="0.75" />
+                    <GradientStop Color="#FFF8C7FF" Offset="1" />
+                </LinearGradientBrush>
+            </Ellipse.Stroke>
+                        </Ellipse>
+                        <Grid x:Name="Icone" Width="76" Height="76"><Rectangle x:Name="IconeCinza" Visibility="Collapsed" Fill="{DynamicResource DDCinzaBrush}" OpacityMask="{DynamicResource HDCon_Generico}" /><Rectangle x:Name="IconeCor" Fill="{DynamicResource HDCon_Generico}" /></Grid>
+                        <Rectangle x:Name="IconeControle" Visibility="Collapsed" Width="76" Height="76" Fill="{DynamicResource HDCon_Generico}" />
+                        <Rectangle x:Name="IconeBranco" Visibility="Collapsed" Width="72" Height="72" Fill="{TemplateBinding Foreground}" OpacityMask="{DynamicResource HDCon_Todos}" />
+                        <Viewbox x:Name="Texto" Visibility="Collapsed" Stretch="Uniform" StretchDirection="DownOnly" Margin="16,0,16,0">
+                            <TextBlock Text="{Binding Name}" Style="{DynamicResource TextBlockBaseStyle}" FontSize="16"
+                                       Foreground="{DynamicResource TextBrushDark}" />
+                        </Viewbox>
+                        <Ellipse x:Name="Ponto" Width="16" Height="16" VerticalAlignment="Bottom" Margin="0,0,0,-7"
+                                 Fill="#FFE60012" Visibility="Hidden" />
+                        <!-- nome do console embaixo do icone, como no Switch 2 -->
+                        <TextBlock x:Name="Rotulo" Visibility="Hidden" IsHitTestVisible="False"
+                                   FontFamily="{DynamicResource DDFonte}" FontSize="40" Foreground="{DynamicResource GlyphBrush}"
+                                   HorizontalAlignment="Center" VerticalAlignment="Top" TextAlignment="Center" Margin="-250,129,-250,-200">
+                            <TextBlock.Style>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="Text" Value="{Binding Name}" />
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding Name}" Value="NES"><Setter Property="Text" Value="Nintendo (NES)" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="GB"><Setter Property="Text" Value="Game Boy" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="SNES"><Setter Property="Text" Value="Super Nintendo" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="PS1"><Setter Property="Text" Value="PlayStation" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="N64"><Setter Property="Text" Value="Nintendo 64" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="GBC"><Setter Property="Text" Value="Game Boy Color" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="PS2"><Setter Property="Text" Value="PlayStation 2" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="GBA"><Setter Property="Text" Value="Game Boy Advance" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="DS"><Setter Property="Text" Value="Nintendo DS" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="PS3"><Setter Property="Text" Value="PlayStation 3" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="3DS"><Setter Property="Text" Value="Nintendo 3DS" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="PS Vita"><Setter Property="Text" Value="PlayStation Vita" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="PS4"><Setter Property="Text" Value="PlayStation 4" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="Switch"><Setter Property="Text" Value="Nintendo Switch" /></DataTrigger>
+                                        <DataTrigger Binding="{Binding Name}" Value="Switch 2"><Setter Property="Text" Value="Nintendo Switch 2" /></DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </TextBlock.Style>
+                        </TextBlock>
+                    </Grid>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <!-- Home Deck: icone de cada console pelo NOME do filtro -->
+                        <DataTrigger Binding="{Binding Name}" Value="PC"><Setter Property="Fill" Value="{DynamicResource HDCon_PC}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PC}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_PC}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Ports"><Setter Property="Fill" Value="{DynamicResource HDCon_Ports}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Ports}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_Ports}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="NES"><Setter Property="Fill" Value="{DynamicResource HDCon_NES}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_NES}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_NES}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="GB"><Setter Property="Fill" Value="{DynamicResource HDCon_GB}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_GB}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_GB}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="SNES"><Setter Property="Fill" Value="{DynamicResource HDCon_SNES}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_SNES}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_SNES}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="N64"><Setter Property="Fill" Value="{DynamicResource HDCon_N64}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_N64}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_N64}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="GBC"><Setter Property="Fill" Value="{DynamicResource HDCon_GBC}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_GBC}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_GBC}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="GBA"><Setter Property="Fill" Value="{DynamicResource HDCon_GBA}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_GBA}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_GBA}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="GameCube"><Setter Property="Fill" Value="{DynamicResource HDCon_GameCube}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_GameCube}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_GameCube}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="DS"><Setter Property="Fill" Value="{DynamicResource HDCon_DS}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_DS}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_DS}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Wii"><Setter Property="Fill" Value="{DynamicResource HDCon_Wii}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Wii}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_Wii}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="3DS"><Setter Property="Fill" Value="{DynamicResource HDCon_3DS}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_3DS}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_3DS}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Wii U"><Setter Property="Fill" Value="{DynamicResource HDCon_Wii_U}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Wii_U}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_Wii_U}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Switch"><Setter Property="Fill" Value="{DynamicResource HDCon_Switch}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Switch}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_Switch}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Switch 2"><Setter Property="Fill" Value="{DynamicResource HDCon_Switch_2}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Switch_2}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_Switch_2}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="PS1"><Setter Property="Fill" Value="{DynamicResource HDCon_PS1}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PS1}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_PS1}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="PS2"><Setter Property="Fill" Value="{DynamicResource HDCon_PS2}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PS2}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_PS2}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="PSP"><Setter Property="Fill" Value="{DynamicResource HDCon_PSP}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PSP}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_PSP}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="PS3"><Setter Property="Fill" Value="{DynamicResource HDCon_PS3}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PS3}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_PS3}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="PS Vita"><Setter Property="Fill" Value="{DynamicResource HDCon_PS_Vita}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PS_Vita}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_PS_Vita}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="PS4"><Setter Property="Fill" Value="{DynamicResource HDCon_PS4}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_PS4}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_PS4}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Xbox 360"><Setter Property="Fill" Value="{DynamicResource HDCon_Xbox_360}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Xbox_360}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_Xbox_360}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Mega Drive"><Setter Property="Fill" Value="{DynamicResource HDCon_Mega_Drive}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Mega_Drive}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCtl_Mega_Drive}" TargetName="IconeControle" /></DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Java"><Setter Property="Fill" Value="{DynamicResource HDCon_Java}" TargetName="IconeCor" /><Setter Property="OpacityMask" Value="{DynamicResource HDCon_Java}" TargetName="IconeCinza" /><Setter Property="Fill" Value="{DynamicResource HDCon_Java}" TargetName="IconeControle" /></DataTrigger>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="Visibility" Value="Visible" TargetName="Anel" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="Brilho" />
+                            <Setter Property="Fill" Value="{DynamicResource DDFocoBrush}" TargetName="Fundo" />
+                            <Trigger.EnterActions>
+                                <BeginStoryboard x:Name="Giro" Storyboard="{StaticResource Girar}" />
+                            </Trigger.EnterActions>
+                            <Trigger.ExitActions>
+                                <StopStoryboard BeginStoryboardName="Giro" />
+                            </Trigger.ExitActions>
+                        </Trigger>
+                        <!-- Home Deck: com um console escolhido (filtro ativo) os outros ficam cinza; em Todos, tudo colorido -->
+                        <DataTrigger Binding="{Binding DataContext.AppSettings.Fullscreen.FilterSettings.IsActive, RelativeSource={RelativeSource AncestorType=ItemsControl}}" Value="True">
+                            <Setter Property="Visibility" Value="Visible" TargetName="IconeCinza" />
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="IconeCor" />
+                        </DataTrigger>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="IconeCinza" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="IconeCor" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="Ponto" />
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="Icone" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="IconeControle" />
+                        </Trigger>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="Visibility" Value="Hidden" TargetName="Ponto" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="Rotulo" />
+                        </Trigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Todos">
+                            <Setter Property="Fill" Value="#FFE60012" TargetName="Fundo" />
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="IconeControle" />
+                            <Setter Property="Margin" Value="4" TargetName="Fundo" />
+                            <Setter Property="Fill" Value="White" TargetName="IconeBranco" />
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="Icone" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="IconeBranco" />
+                        </DataTrigger>
+                        <DataTrigger Binding="{Binding Name}" Value="Favoritos">
+                            <Setter Property="Fill" Value="#FFE60012" TargetName="Fundo" />
+                            <Setter Property="Margin" Value="4" TargetName="Fundo" />
+                            <Setter Property="Fill" Value="White" TargetName="IconeBranco" />
+                            <Setter Property="Visibility" Value="Collapsed" TargetName="Icone" />
+                            <Setter Property="Visibility" Value="Visible" TargetName="IconeBranco" />
+                        </DataTrigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding Name}" Value="Favoritos">
+                <Setter Property="Grid.Column" Value="0" />
+                <Setter Property="Visibility" Value="Collapsed" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Todos">
+                <Setter Property="Grid.Column" Value="0" />
+                <!-- Home Deck: primeiro da barra. Se o foco cair no para-choque da esquerda (Main.xaml), volta pra ca -->
+                <Setter Property="pbeh:FocusBahaviors.FocusBinding" Value="{Binding Children[0].IsKeyboardFocused, RelativeSource={RelativeSource AncestorType=StackPanel}}" />
+                
+                
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PC">
+                <Setter Property="Grid.Column" Value="1" />
+                <Setter Property="Foreground" Value="#FFF5821F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Ports">
+                <Setter Property="Grid.Column" Value="2" />
+                <Setter Property="Foreground" Value="#FF2DB34A" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="NES">
+                <Setter Property="Grid.Column" Value="3" />
+                <Setter Property="Foreground" Value="#FFE8473F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="GB">
+                <Setter Property="Grid.Column" Value="4" />
+                <Setter Property="Foreground" Value="#FF2F6FE0" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="SNES">
+                <Setter Property="Grid.Column" Value="5" />
+                <Setter Property="Foreground" Value="#FF19A7C9" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="N64">
+                <Setter Property="Grid.Column" Value="6" />
+                <Setter Property="Foreground" Value="#FFF5821F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="GBC">
+                <Setter Property="Grid.Column" Value="7" />
+                <Setter Property="Foreground" Value="#FF2DB34A" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="GBA">
+                <Setter Property="Grid.Column" Value="8" />
+                <Setter Property="Foreground" Value="#FFE8473F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="GameCube">
+                <Setter Property="Grid.Column" Value="9" />
+                <Setter Property="Foreground" Value="#FF2F6FE0" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="DS">
+                <Setter Property="Grid.Column" Value="10" />
+                <Setter Property="Foreground" Value="#FF19A7C9" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Wii">
+                <Setter Property="Grid.Column" Value="11" />
+                <Setter Property="Foreground" Value="#FFF5821F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="3DS">
+                <Setter Property="Grid.Column" Value="12" />
+                <Setter Property="Foreground" Value="#FF2DB34A" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Wii U">
+                <Setter Property="Grid.Column" Value="13" />
+                <Setter Property="Foreground" Value="#FFE8473F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Switch">
+                <Setter Property="Grid.Column" Value="14" />
+                <Setter Property="Foreground" Value="#FF2F6FE0" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Switch 2">
+                <Setter Property="Grid.Column" Value="15" />
+                <Setter Property="Foreground" Value="#FF19A7C9" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PS1">
+                <Setter Property="Grid.Column" Value="16" />
+                <Setter Property="Foreground" Value="#FFF5821F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PS2">
+                <Setter Property="Grid.Column" Value="17" />
+                <Setter Property="Foreground" Value="#FF2DB34A" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PSP">
+                <Setter Property="Grid.Column" Value="18" />
+                <Setter Property="Foreground" Value="#FFE8473F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PS3">
+                <Setter Property="Grid.Column" Value="19" />
+                <Setter Property="Foreground" Value="#FF2F6FE0" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PS Vita">
+                <Setter Property="Grid.Column" Value="20" />
+                <Setter Property="Foreground" Value="#FF19A7C9" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="PS4">
+                <Setter Property="Grid.Column" Value="21" />
+                <Setter Property="Foreground" Value="#FFF5821F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Xbox 360">
+                <Setter Property="Grid.Column" Value="22" />
+                <Setter Property="Foreground" Value="#FF2DB34A" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Mega Drive">
+                <Setter Property="Grid.Column" Value="23" />
+                <Setter Property="Foreground" Value="#FFE8473F" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Java">
+                <Setter Property="Grid.Column" Value="24" />
+                <!-- Home Deck: ultimo da barra. Se o foco cair no para-choque da direita (Main.xaml), volta pra ca -->
+                <Setter Property="pbeh:FocusBahaviors.FocusBinding" Value="{Binding Children[2].IsKeyboardFocused, RelativeSource={RelativeSource AncestorType=StackPanel}}" />
+                <Setter Property="Foreground" Value="#FF2F6FE0" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Nintendo">
+                <Setter Property="Visibility" Value="Collapsed" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Sony">
+                <Setter Property="Visibility" Value="Collapsed" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Sega">
+                <Setter Property="Visibility" Value="Collapsed" />
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Name}" Value="Xbox">
+                <Setter Property="Visibility" Value="Collapsed" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style TargetType="{x:Type FilterPresetSelector}">
+        <Setter Property="Focusable" Value="False" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type FilterPresetSelector}">
+                    <ItemsControlEx x:Name="PART_ItemsFilterPresets" Focusable="False"
+                                    KeyboardNavigation.DirectionalNavigation="Continue" HorizontalLayout="True">
+                        <ItemsControl.ItemContainerStyle>
+                            <Style TargetType="FrameworkElement">
+                                <Setter Property="Grid.Column" Value="25" />
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding Name}" Value="Todos">
+                                        <Setter Property="Grid.Column" Value="0" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Favoritos">
+                                        <Setter Property="Grid.Column" Value="0" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PC">
+                                        <Setter Property="Grid.Column" Value="1" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Ports">
+                                        <Setter Property="Grid.Column" Value="2" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="NES">
+                                        <Setter Property="Grid.Column" Value="3" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="GB">
+                                        <Setter Property="Grid.Column" Value="4" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="SNES">
+                                        <Setter Property="Grid.Column" Value="5" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="N64">
+                                        <Setter Property="Grid.Column" Value="6" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="GBC">
+                                        <Setter Property="Grid.Column" Value="7" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="GBA">
+                                        <Setter Property="Grid.Column" Value="8" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="GameCube">
+                                        <Setter Property="Grid.Column" Value="9" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="DS">
+                                        <Setter Property="Grid.Column" Value="10" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Wii">
+                                        <Setter Property="Grid.Column" Value="11" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="3DS">
+                                        <Setter Property="Grid.Column" Value="12" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Wii U">
+                                        <Setter Property="Grid.Column" Value="13" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Switch">
+                                        <Setter Property="Grid.Column" Value="14" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Switch 2">
+                                        <Setter Property="Grid.Column" Value="15" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PS1">
+                                        <Setter Property="Grid.Column" Value="16" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PS2">
+                                        <Setter Property="Grid.Column" Value="17" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PSP">
+                                        <Setter Property="Grid.Column" Value="18" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PS3">
+                                        <Setter Property="Grid.Column" Value="19" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PS Vita">
+                                        <Setter Property="Grid.Column" Value="20" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="PS4">
+                                        <Setter Property="Grid.Column" Value="21" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Xbox 360">
+                                        <Setter Property="Grid.Column" Value="22" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Mega Drive">
+                                        <Setter Property="Grid.Column" Value="23" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Java">
+                                        <Setter Property="Grid.Column" Value="24" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Nintendo">
+                                        <Setter Property="Visibility" Value="Collapsed" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Sony">
+                                        <Setter Property="Visibility" Value="Collapsed" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Sega">
+                                        <Setter Property="Visibility" Value="Collapsed" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding Name}" Value="Xbox">
+                                        <Setter Property="Visibility" Value="Collapsed" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </ItemsControl.ItemContainerStyle>
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <Grid>
+                                    <Grid.ColumnDefinitions><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+                                </Grid>
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.Template>
+                            <ControlTemplate>
+                                <ScrollViewer Focusable="False" HorizontalScrollBarVisibility="Hidden"
+                                              VerticalScrollBarVisibility="Disabled" CanContentScroll="False">
+                                    <ItemsPresenter />
+                                </ScrollViewer>
+                            </ControlTemplate>
+                        </ItemsControl.Template>
+                    </ItemsControlEx>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

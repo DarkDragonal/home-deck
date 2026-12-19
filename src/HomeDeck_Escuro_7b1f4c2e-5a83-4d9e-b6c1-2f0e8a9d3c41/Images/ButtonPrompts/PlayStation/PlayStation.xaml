@@ -1,0 +1,112 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <DataTemplate x:Key="ButtonPromptA">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <Path Data="M 13,13 L 27,27 M 27,13 L 13,27" Stroke="{DynamicResource MainBackgourndBrush}" StrokeThickness="3.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptB">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <Path Data="M 28,20 A 8,8 0 1 1 12,20 A 8,8 0 1 1 28,20" Stroke="{DynamicResource MainBackgourndBrush}" StrokeThickness="3.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptX">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <Path Data="M 13,13 L 27,13 L 27,27 L 13,27 Z" Stroke="{DynamicResource MainBackgourndBrush}" StrokeThickness="3.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptY">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <Path Data="M 20,11 L 29,27 L 11,27 Z" Stroke="{DynamicResource MainBackgourndBrush}" StrokeThickness="3.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptLB">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <TextBlock Text="L1" FontFamily="Segoe UI" FontWeight="Bold" FontSize="15" Foreground="{DynamicResource MainBackgourndBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,2" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptRB">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <TextBlock Text="R1" FontFamily="Segoe UI" FontWeight="Bold" FontSize="15" Foreground="{DynamicResource MainBackgourndBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,2" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptLT">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <TextBlock Text="L2" FontFamily="Segoe UI" FontWeight="Bold" FontSize="15" Foreground="{DynamicResource MainBackgourndBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,2" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptRT">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <TextBlock Text="R2" FontFamily="Segoe UI" FontWeight="Bold" FontSize="15" Foreground="{DynamicResource MainBackgourndBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,2" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptBack">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <Path Data="M 15,12 L 15,22 M 20,12 L 20,22 M 25,12 L 25,22" Stroke="{DynamicResource MainBackgourndBrush}" StrokeThickness="3.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptStart">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <Path Data="M 12,14 L 28,14 M 12,20 L 28,20 M 12,26 L 28,26" Stroke="{DynamicResource MainBackgourndBrush}" StrokeThickness="3.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptLS">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <TextBlock Text="L3" FontFamily="Segoe UI" FontWeight="Bold" FontSize="15" Foreground="{DynamicResource MainBackgourndBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,2" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+    <DataTemplate x:Key="ButtonPromptRS">
+        <Viewbox>
+            <Grid Width="40" Height="40">
+                <Ellipse Fill="{DynamicResource TextBrush}" />
+                <TextBlock Text="R3" FontFamily="Segoe UI" FontWeight="Bold" FontSize="15" Foreground="{DynamicResource MainBackgourndBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,2" />
+            </Grid>
+        </Viewbox>
+    </DataTemplate>
+
+</ResourceDictionary>
