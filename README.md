@@ -26,7 +26,7 @@ Vem em duas versões: **Home Deck (Escuro)** e **Home Deck (Claro)**.
 
 ## Instalar
 
-1. Baixe o arquivo `.pthm` da versão que quiser na pasta [`release`](release) (ou na aba **Releases** do GitHub).
+1. Instale pelo próprio Playnite: no modo desktop, **Add-ons → Procurar → Temas de tela cheia** e procure **Home Deck** (quando ele estiver no banco de add-ons). Ou baixe o arquivo `.pthm` da versão que quiser na pasta [`release`](release) (ou na aba **Releases** do GitHub).
 2. Com o Playnite **fechado**, dê dois cliques no `.pthm`. O Playnite abre e pergunta se quer instalar. Confirme.
 3. Abra o Playnite em **modo tela cheia** → **Menu** (engrenagem) → **Configurações** → **Aparência** → **Tema** → escolha **Home Deck (Escuro)** ou **Home Deck (Claro)**.
 4. Reinicie o Playnite.
@@ -40,9 +40,9 @@ A barra mostra os seus **filtros salvos** (presets) do Playnite. O tema reconhec
 `Todos` · `PC` · `Ports` · `NES` · `GB` · `SNES` · `N64` · `GBC` · `GBA` · `GameCube` · `DS` · `Wii` · `3DS` · `Wii U` · `Switch` · `Switch 2` · `PS1` · `PS2` · `PSP` · `PS3` · `PS Vita` · `PS4` · `Xbox 360` · `Mega Drive` · `Java`
 
 - Para criar um filtro salvo: no modo **desktop** do Playnite, monte o filtro (por exemplo, Plataforma = Super Nintendo) e salve como preset com o nome `SNES`. Marque a opção para ele aparecer na tela cheia.
-- `Todos` é um filtro salvo sem nenhum filtro ligado.
+- `Todos` é um filtro salvo sem nenhum filtro ligado. O nome `All` também funciona.
 - Um filtro com nome fora da lista aparece no fim da barra, com um ícone genérico.
-- A trava das setas usa os nomes `Todos` (primeiro) e `Java` (último). Se o seu último console for outro, troque `Java` pelo nome dele no fim do arquivo `CustomControls/FilterPresetSelector.xaml` (procure `Children[2]`).
+- A trava das setas usa os nomes `Todos`/`All` (primeiro) e `Java` (último). Se o seu último console for outro, troque `Java` pelo nome dele no fim do arquivo `CustomControls/FilterPresetSelector.xaml` (procure `Children[2]`).
 
 ## Personalizar
 
@@ -121,7 +121,7 @@ Two versions: **Home Deck (Escuro)** = dark and **Home Deck (Claro)** = light.
 
 ## Install
 
-1. Download the `.pthm` file for the version you want from the [`release`](release) folder (or the GitHub **Releases** tab).
+1. Install it from Playnite itself: in desktop mode, **Add-ons → Browse → Fullscreen themes** and search for **Home Deck** (once it is listed in the add-on database). Or download the `.pthm` file for the version you want from the [`release`](release) folder (or the GitHub **Releases** tab).
 2. With Playnite **closed**, double-click the `.pthm`. Playnite opens and asks to install it. Confirm.
 3. In **fullscreen mode**, open **Menu** (gear) → **Settings** → **Appearance** → **Theme** → pick **Home Deck (Escuro)** or **Home Deck (Claro)**.
 4. Restart Playnite.
@@ -135,9 +135,9 @@ The bar shows your saved Playnite **filter presets**. The theme recognizes each 
 `Todos` · `PC` · `Ports` · `NES` · `GB` · `SNES` · `N64` · `GBC` · `GBA` · `GameCube` · `DS` · `Wii` · `3DS` · `Wii U` · `Switch` · `Switch 2` · `PS1` · `PS2` · `PSP` · `PS3` · `PS Vita` · `PS4` · `Xbox 360` · `Mega Drive` · `Java`
 
 - To create a preset: in Playnite's **desktop** mode, set up the filter (e.g. Platform = Super Nintendo) and save it as a preset named `SNES`, with the option to show it in fullscreen mode turned on.
-- `Todos` ("All") is a preset with no filters on.
+- `Todos` is a preset with no filters on. You can also name it `All`.
 - A preset with any other name shows up at the end of the bar with a generic icon.
-- The arrow-key stop uses the names `Todos` (first) and `Java` (last). If your last console is a different one, replace `Java` with its name near the end of `CustomControls/FilterPresetSelector.xaml` (search for `Children[2]`).
+- The arrow-key stop uses the names `Todos`/`All` (first) and `Java` (last). If your last console is a different one, replace `Java` with its name near the end of `CustomControls/FilterPresetSelector.xaml` (search for `Children[2]`).
 
 ## Customizing
 

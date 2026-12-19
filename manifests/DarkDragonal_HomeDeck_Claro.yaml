@@ -1,0 +1,22 @@
+AddonId: 'HomeDeck_Claro_3e9d6a10-c47b-4f25-9e8a-51b2d7c0f6a8'
+Type: ThemeFullscreen
+Name: 'Home Deck (Claro)'
+Author: 'DarkDragonal'
+ShortDescription: 'Fullscreen theme inspired by modern console home menus, light version. Square covers and a console bar that lights up.'
+InstallerManifestUrl: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/manifests/HomeDeck_Claro_installer.yaml
+SourceUrl: https://github.com/DarkDragonal/home-deck
+Description: |
+  Home Deck is a fullscreen theme inspired by modern console home menus.
+  - Console bar built from your filter presets: every icon is colored on "All", and when you pick a console it turns into that console's controller while the others go gray.
+  - Clock and shortcuts at the top, showing the controller button for each one.
+  - Made for square covers (SteamGridDB 512x512 recommended).
+  Comes in two versions: Escuro (dark) and Claro (light). See the GitHub page for preset names and setup (English and Portuguese).
+Tags: ['Theme', 'Fullscreen', 'Console', 'Square covers', 'light']
+Links:
+    GitHub: https://github.com/DarkDragonal/home-deck
+    Ko-fi: https://ko-fi.com/darkdragonal
+Screenshots:
+    - Thumbnail: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/screenshots/thumbs/claro_todos.jpg
+      Image: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/screenshots/claro_todos.jpg
+    - Thumbnail: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/screenshots/thumbs/claro_snes.jpg
+      Image: https://raw.githubusercontent.com/DarkDragonal/home-deck/main/screenshots/claro_snes.jpg
